@@ -1,0 +1,10 @@
+[
+  {"code": "designer_1", "full_name": "Иванов И.И.", "role": "designer",
+   "hours_per_day": 6, "is_available": true},
+  {"code": "frontend_1", "full_name": "Петров П.П.", "role": "frontend",
+   "hours_per_day": 6, "is_available": true},
+  {"code": "backend_1", "full_name": "Сидоров С.С.", "role": "backend",
+   "hours_per_day": 6, "is_available": true},
+  {"code": "backend_2", "full_name": "Кузнецов К.К.", "role": "backend",
+   "hours_per_day": 6, "is_available": true}
+]

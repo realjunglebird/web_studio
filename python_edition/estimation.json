@@ -1,0 +1,83 @@
+{
+  "estimation": {
+    "rows": [
+      {
+        "name": "Дизайн уникальной страницы",
+        "quantity": 5,
+        "hours": 30.0,
+        "cost": 45000.0
+      },
+      {
+        "name": "Адаптивная вёрстка страницы",
+        "quantity": 5,
+        "hours": 40.0,
+        "cost": 72000.0
+      },
+      {
+        "name": "Модуль каталога товаров",
+        "quantity": 1,
+        "hours": 40.0,
+        "cost": 88000.0
+      },
+      {
+        "name": "Интеграция онлайн-оплаты",
+        "quantity": 1,
+        "hours": 16.0,
+        "cost": 35200.0
+      }
+    ],
+    "hours": 151,
+    "base_cost": 240200.0,
+    "total_cost": 288240,
+    "days": 13,
+    "warning": ""
+  },
+  "plan": {
+    "assignments": [
+      {
+        "item_no": 2,
+        "service_code": "layout_page",
+        "name": "Адаптивная вёрстка страницы",
+        "role": "frontend",
+        "hours": 48.0,
+        "executor": "frontend_1",
+        "executor_name": "Петров П.П."
+      },
+      {
+        "item_no": 3,
+        "service_code": "catalog_module",
+        "name": "Модуль каталога товаров",
+        "role": "backend",
+        "hours": 48.0,
+        "executor": "backend_1",
+        "executor_name": "Сидоров С.С."
+      },
+      {
+        "item_no": 1,
+        "service_code": "design_page",
+        "name": "Дизайн уникальной страницы",
+        "role": "designer",
+        "hours": 36.0,
+        "executor": "designer_1",
+        "executor_name": "Иванов И.И."
+      },
+      {
+        "item_no": 4,
+        "service_code": "payment_integration",
+        "name": "Интеграция онлайн-оплаты",
+        "role": "backend",
+        "hours": 19.2,
+        "executor": "backend_2",
+        "executor_name": "Кузнецов К.К."
+      }
+    ],
+    "loads": {
+      "designer_1": 36.0,
+      "frontend_1": 48.0,
+      "backend_1": 48.0,
+      "backend_2": 19.2
+    },
+    "warnings": [],
+    "days": 8
+  }
+}

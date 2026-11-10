@@ -1,0 +1,11 @@
+{
+  "client": "ООО «Ромашка»",
+  "items": [
+    {"service_code": "design_page", "quantity": 5},
+    {"service_code": "layout_page", "quantity": 5},
+    {"service_code": "catalog_module", "quantity": 1},
+    {"service_code": "payment_integration", "quantity": 1}
+  ],
+  "complexity": 1.2, "urgency": 1.0,
+  "team_size": 2, "hours_per_day": 6, "desired_days": 20
+}

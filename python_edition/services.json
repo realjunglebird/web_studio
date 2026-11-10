@@ -1,0 +1,10 @@
+[
+  {"code": "design_page", "name": "Дизайн уникальной страницы",
+   "unit": "страница", "role": "designer", "base_hours": 6, "hourly_rate": 1500},
+  {"code": "layout_page", "name": "Адаптивная вёрстка страницы",
+   "unit": "страница", "role": "frontend", "base_hours": 8, "hourly_rate": 1800},
+  {"code": "catalog_module", "name": "Модуль каталога товаров",
+   "unit": "модуль", "role": "backend", "base_hours": 40, "hourly_rate": 2200},
+  {"code": "payment_integration", "name": "Интеграция онлайн-оплаты",
+   "unit": "интеграция", "role": "backend", "base_hours": 16, "hourly_rate": 2200}
+]
